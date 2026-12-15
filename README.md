@@ -6,7 +6,7 @@ This project does not rely on ad-hoc or "vibe" coding. Instead, every feature, d
 
 # Student Task Manager
 
-A simple REST API for managing student tasks with clean code, secure validation, and meaningful automated tests.
+A simple REST API for managing student tasks with clean code, secure validation, and meaningful automated tests using Spec Driven Development.
 
 ## Features
 
